@@ -1,0 +1,11 @@
+# Optional, for headless Python 3.12 deployments without system OCR.
+# Install requirements.lock.txt, then this list. Install the engine with
+# pip install --no-deps rapidocr-onnxruntime==1.4.4 to avoid a GUI cv2 build.
+numpy>=1.24,<3
+opencv-python-headless>=4.10,<5
+onnxruntime==1.32.0
+pyclipper>=1.2
+Shapely>=2.0.5
+PyYAML>=6
+six>=1.15
+tqdm>=4.60

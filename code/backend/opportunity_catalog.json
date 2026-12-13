@@ -1,0 +1,295 @@
+{
+  "school": "四川大学",
+  "verifiedAt": "2026-11-25",
+  "items": [
+    {
+      "id": "scu-water-design-2026",
+      "title": "2026年四川大学水利创新设计大赛",
+      "publisher": "四川大学水利水电学院、教务处",
+      "sourceUrl": "https://jwc.scu.edu.cn/info/1043/10950.htm",
+      "publishedAt": "2026-11-25",
+      "applicationDeadline": "2026-12-22",
+      "undergradYears": [1, 2, 3, 4, 5],
+      "participationMode": null,
+      "participationSchedule": null,
+      "extraEligibility": "须组队报名，每队学生不超过5人。",
+      "eligibilityNotes": "在校本科生均可组队报名，每队学生不超过5人。拟于2027年1月6日比赛，具体时间、地点和答辩安排待通知。",
+      "evidence": {
+        "publishedAt": "添加时间：2026-11-25",
+        "applicationDeadline": "12月22日24:00前",
+        "undergradYears": "在校本科生，专业不限，组队报名。",
+        "extraEligibility": "每队学生不超过5人",
+        "eligibilityNotes": "具体比赛时间、地点、答辩要求及相关安排将在校赛QQ群内另行通知。"
+      }
+    },
+    {
+      "id": "scu-innovation-training-2027",
+      "title": "四川大学2027年度大学生创新训练计划",
+      "publisher": "四川大学教务处",
+      "sourceUrl": "https://jwc.scu.edu.cn/info/1069/10930.htm",
+      "publishedAt": "2026-11-12",
+      "applicationStart": "2026-11-23T09:00:00+08:00",
+      "applicationDeadline": "2026-12-09T17:00:00+08:00",
+      "undergradYears": null,
+      "participationMode": null,
+      "participationSchedule": null,
+      "extraEligibility": "不同子计划的课题来源、负责人和导师条件不同，请按拟报子计划核对。",
+      "eligibilityNotes": "截至时间为学生申报端口关闭时间。项目负责人在线提交申报书，项目实施方式及每周时段由具体课题决定。",
+      "evidence": {
+        "publishedAt": "添加时间：2026-11-12",
+        "applicationStart": "11 月 23日 9:00",
+        "applicationDeadline": "12 月 9 日 17:00",
+        "extraEligibility": "本专项项目负责人限拔尖计划 2.0、强基计划、“树人班”在校本科生。",
+        "eligibilityNotes": "在线填报项目申报书"
+      }
+    },
+    {
+      "id": "scu-heidelberg-field-study-2027",
+      "title": "“大川视界”2027年寒假海德堡大学研学计划",
+      "publisher": "四川大学教务处、国际合作与交流处",
+      "sourceUrl": "https://jwc.scu.edu.cn/info/1069/10920.htm",
+      "publishedAt": "2026-11-04",
+      "applicationStart": "2026-11-04",
+      "applicationDeadline": "2026-11-23",
+      "undergradYears": [2, 3, 4, 5],
+      "participationMode": "onsite",
+      "participationSchedule": null,
+      "extraEligibility": "须为全日制本科在校生，出行前满18岁，GPA至少3.0并取得所要求的英语成绩。",
+      "eligibilityNotes": "海外活动时间为2027年1月17日至30日，跨工作日和周末。",
+      "evidence": {
+        "publishedAt": "添加时间：2026-11-04",
+        "applicationStart": "即日起启动",
+        "applicationDeadline": "即日起至2026年11月23日24点",
+        "undergradYears": "全日制在校本科生（大一新生除外）",
+        "participationMode": "1月17日抵达德国法兰克福",
+        "extraEligibility": "出行前须年满18周岁。",
+        "eligibilityNotes": "2027年1月17日（星期日）至1月30日（星期六）"
+      }
+    },
+    {
+      "id": "scu-career-competition-2026",
+      "title": "第四届全国大学生职业规划大赛四川大学校赛",
+      "publisher": "四川大学新闻传播与出版学院",
+      "sourceUrl": "https://jcp.scu.edu.cn/info/1021/4153.htm",
+      "publishedAt": "2026-11-06",
+      "applicationDeadline": "2026-11-15",
+      "undergradYears": null,
+      "participationMode": null,
+      "participationSchedule": null,
+      "extraEligibility": "成长赛道主要面向非毕业年级普通本科生。就业赛道本科组面向三、四年级及部分专业五年级，已通过推免获得录取资格者除外。",
+      "eligibilityNotes": "学院公开的校赛宣传页。注册与提交材料在线进行，后续比赛的参与方式以具体安排为准。",
+      "evidence": {
+        "publishedAt": "上传时间：2026-11-06 00:49",
+        "applicationDeadline": "即日起至11月15日",
+        "extraEligibility": "主要面向普通本科非毕业年级学生",
+        "eligibilityNotes": "登录全国大学生职业规划大赛平台"
+      }
+    },
+    {
+      "id": "scu-network-commentary-2026",
+      "title": "第五届川渝大学生网络评论大赛",
+      "publisher": "四川大学党委宣传部",
+      "sourceUrl": "https://xcb.scu.edu.cn/info/1009/2742.htm",
+      "publishedAt": "2026-10-09",
+      "applicationDeadline": "2026-11-10",
+      "undergradYears": [1, 2, 3, 4, 5],
+      "participationMode": "online",
+      "participationSchedule": "flexible",
+      "eligibilityNotes": "此条对应个人作品征集阶段，截止前可自行投稿。",
+      "evidence": {
+        "publishedAt": "发布时间:2026-10-09",
+        "applicationDeadline": "投稿截止日期：11月10日",
+        "undergradYears": "川渝两地在校大学生（含普通高校本科生、硕士和博士研究生）",
+        "participationMode": "向大赛官方征稿小程序投稿",
+        "participationSchedule": "学生个人可在2026年11月10日前向大赛官方征稿小程序投稿。"
+      }
+    },
+    {
+      "id": "scu-mechanics-contest-2026",
+      "title": "2026年四川省大学生孙训方力学竞赛四川大学报名",
+      "publisher": "四川大学建筑与环境学院、教务处",
+      "sourceUrl": "https://jwc.scu.edu.cn/info/1043/10833.htm",
+      "publishedAt": "2026-09-16",
+      "applicationStart": "2026-09-16",
+      "applicationDeadline": "2026-09-26T17:00:00+08:00",
+      "undergradYears": null,
+      "participationMode": "onsite",
+      "participationSchedule": "weekend",
+      "extraEligibility": "限修读理论力学、材料力学或工程力学课程的理工科学生，校内择优选拔。",
+      "eligibilityNotes": "这里记录校内择优选拔报名截止。公告另载省赛系统报名截止为10月12日及晚报自行承担报名费。",
+      "evidence": {
+        "publishedAt": "添加时间：2026-09-16",
+        "applicationStart": "即日起至9月26日下午17：00",
+        "applicationDeadline": "9月26日下午17：00前完成报名并经校内择优选拔",
+        "participationMode": "在四川大学江安校区（仅限川大参赛同学）举行。",
+        "participationSchedule": "2026年11月7日（星期六）",
+        "extraEligibility": "选修了理论力学、材料力学或工程力学课程的理工科本科生",
+        "eligibilityNotes": "报名截止日期10月12日。"
+      }
+    },
+    {
+      "id": "scu-math-contest-2026",
+      "title": "第十八届全国大学生数学竞赛四川赛区赛",
+      "publisher": "四川大学数学学院、教务处",
+      "sourceUrl": "https://jwc.scu.edu.cn/info/1043/10814.htm",
+      "publishedAt": "2026-09-11",
+      "applicationStart": "2026-09-11",
+      "applicationDeadline": "2026-10-08T17:00:00+08:00",
+      "undergradYears": [2, 3, 4, 5],
+      "participationMode": "onsite",
+      "participationSchedule": "weekend",
+      "eligibilityNotes": "对应四川赛区分区初赛。专业决定应报名的竞赛组别。",
+      "evidence": {
+        "publishedAt": "添加时间：2026-09-11",
+        "applicationStart": "即日起至10月8日下午17：00",
+        "applicationDeadline": "10月8日下午17：00",
+        "undergradYears": "大学本科二年级或二年级以上的在校本科生。",
+        "participationMode": "必须选择在望江或江安校区参赛",
+        "participationSchedule": "11月14日（星期六）上午9:00—11:30",
+        "eligibilityNotes": "竞赛分为数学专业类和非数学专业类"
+      }
+    },
+    {
+      "id": "scu-english-video-2026",
+      "title": "2026年“外研社·国才杯”英语组短视频赛项四川大学校内选拔",
+      "publisher": "四川大学教务处",
+      "sourceUrl": "https://jwc.scu.edu.cn/info/1043/10818.htm",
+      "publishedAt": "2026-09-11",
+      "applicationDeadline": "2026-09-17T23:59:00+08:00",
+      "undergradYears": [1, 2, 3, 4, 5],
+      "participationMode": "online",
+      "participationSchedule": "flexible",
+      "eligibilityNotes": "此条对应按时制作并在线提交短视频的校内选拔阶段；支持个人或本校组队。",
+      "evidence": {
+        "publishedAt": "添加时间：2026-09-11",
+        "applicationDeadline": "2026年9月17日晚23点59分前",
+        "undergradYears": "在校本科生、硕士研究生或外籍留学生。",
+        "participationMode": "填写B站作品链接",
+        "participationSchedule": "须于2026年9月17日晚23点59分前",
+        "eligibilityNotes": "选手可选择个人参赛或团队参赛。"
+      }
+    },
+    {
+      "id": "scu-english-comprehensive-2026",
+      "title": "2026年“外研社·国才杯”英语组综合能力比赛四川大学校内选拔",
+      "publisher": "四川大学外国语学院、教务处",
+      "sourceUrl": "https://jwc.scu.edu.cn/info/1043/10798.htm",
+      "publishedAt": "2026-09-08",
+      "applicationDeadline": "2026-10-08T18:00:00+08:00",
+      "undergradYears": [1, 2, 3, 4, 5],
+      "participationMode": null,
+      "participationSchedule": "weekend",
+      "extraEligibility": "需满足公告所列的英语成绩、竞赛成绩或往届省赛资格之一。",
+      "eligibilityNotes": "2026年10月11日为星期日。此页仅给出校内选拔时间，地点及细节另行公布。",
+      "evidence": {
+        "publishedAt": "添加时间：2026-09-08",
+        "applicationDeadline": "10月8日18:00",
+        "undergradYears": "在校本科生、硕士研究生或外籍留学生",
+        "participationSchedule": "时间：10月11日9:30-11:00",
+        "extraEligibility": "符合下列一项条件者可以报名",
+        "eligibilityNotes": "校内选拔地点及更多细节将在QQ群内公布。"
+      }
+    },
+    {
+      "id": "scu-english-speech-2026",
+      "title": "2026年“外研社·国才杯”英语演讲四川大学选拔赛",
+      "publisher": "四川大学外国语学院、教务处",
+      "sourceUrl": "https://jwc.scu.edu.cn/info/1043/10800.htm",
+      "publishedAt": "2026-09-08",
+      "applicationDeadline": "2026-10-07T23:59:00+08:00",
+      "undergradYears": [1, 2, 3, 4, 5],
+      "participationMode": null,
+      "participationSchedule": null,
+      "extraEligibility": "往届该语种该赛项国赛冠、亚、季军不可继续参赛。",
+      "eligibilityNotes": "初选需线上报名且自行录制视频；晋级后参加校园赛决赛，两个阶段的方式与时段不同。",
+      "evidence": {
+        "publishedAt": "添加时间：2026-09-08",
+        "applicationDeadline": "2026年10月7日23点59分之前完成报名。",
+        "undergradYears": "全日制在校本科生和硕士研究生，包括来华留学生。",
+        "extraEligibility": "国赛冠、亚、季军的选手不得继续参加该语种该赛项比赛。",
+        "eligibilityNotes": "初选阶段前10名的选手将进入校园赛决赛。"
+      }
+    },
+    {
+      "id": "scu-mind-philosophy-research-2026",
+      "title": "2026年心性哲学与心理健康科学研究项目",
+      "publisher": "四川大学哲学系、心性哲学与心理健康研究所",
+      "sourceUrl": "https://zxx.scu.edu.cn/info/1016/4410.htm",
+      "publishedAt": "2026-09-04",
+      "applicationStart": "2026-09-04",
+      "applicationDeadline": "2026-09-15",
+      "undergradYears": [1, 2, 3, 4, 5],
+      "participationMode": null,
+      "participationSchedule": null,
+      "eligibilityNotes": "本科生可申请本科资助类别。研究周期为2026年10月至2027年10月，公告未列常规参与方式和每周时段。",
+      "evidence": {
+        "publishedAt": "发布时间：2026-09-04",
+        "applicationStart": "申报时间：2026年9月4-15日",
+        "applicationDeadline": "申报时间：2026年9月4-15日",
+        "undergradYears": "在读本科生，5项",
+        "eligibilityNotes": "项目研究周期为1年（即2026年10月-2027年10月）"
+      }
+    },
+    {
+      "id": "scu-ai-education-contest-2026",
+      "title": "2026年“AI+教育”创新应用技能大赛四川大学校赛",
+      "publisher": "四川大学教务处、信息化建设与管理办公室",
+      "sourceUrl": "https://jwc.scu.edu.cn/info/1043/10774.htm",
+      "publishedAt": "2026-08-31",
+      "applicationStart": "2026-08-31",
+      "applicationDeadline": "2026-10-15",
+      "undergradYears": [1, 2, 3, 4, 5],
+      "participationMode": null,
+      "participationSchedule": null,
+      "eligibilityNotes": "校内师生可个人或组队报名；各赛道的评审和实战安排不同，需核对拟报赛道。",
+      "evidence": {
+        "publishedAt": "添加时间：2026-08-31",
+        "applicationStart": "报名阶段：2026年8月31日—10月15日",
+        "applicationDeadline": "报名阶段：2026年8月31日—10月15日",
+        "undergradYears": "校内师生均可参与。",
+        "eligibilityNotes": "评审采取线上和线下评审相结合的方法。"
+      }
+    },
+    {
+      "id": "scu-liberal-arts-practice-2026",
+      "title": "2026年四川大学大学生新文科实践创新大赛校内选拔",
+      "publisher": "四川大学教务处",
+      "sourceUrl": "https://jwc.scu.edu.cn/info/1069/10768.htm",
+      "publishedAt": "2026-08-28",
+      "applicationStart": "2026-08-28",
+      "applicationDeadline": "2026-09-10",
+      "undergradYears": [1, 2, 3, 4, 5],
+      "participationMode": null,
+      "participationSchedule": null,
+      "extraEligibility": "团队负责人须为文科专业本科生。成员可跨学科，团队及作品还有额外要求。",
+      "eligibilityNotes": "9月10日为学生网上注册报名截止，9月15日是资格审核完成节点。初赛包括网评和现场赛。",
+      "evidence": {
+        "publishedAt": "2026-08-28",
+        "applicationStart": "参赛报名（即日起—9月15日）",
+        "applicationDeadline": "2026年9月1 0日前通过大赛系统",
+        "undergradYears": "面向我校全日制在校本科生、研究生",
+        "extraEligibility": "须为文科专业本科生",
+        "eligibilityNotes": "初赛分为网评和现场赛。"
+      }
+    },
+    {
+      "id": "scu-robocup-fira-2026",
+      "title": "2026中国机器人大赛暨RoboCup机器人世界杯中国赛（FIRA小型组）四川大学校赛",
+      "publisher": "四川大学电气工程学院、教务处",
+      "sourceUrl": "https://jwc.scu.edu.cn/info/1043/10767.htm",
+      "publishedAt": "2026-08-28",
+      "applicationDeadline": "2026-09-02",
+      "undergradYears": [1, 2, 3, 4, 5],
+      "participationMode": null,
+      "participationSchedule": "weekday",
+      "eligibilityNotes": "校赛为2026年9月4日星期五。须组队，人数按具体赛项规则核对。",
+      "evidence": {
+        "publishedAt": "添加时间：2026-08-28",
+        "applicationDeadline": "校赛报名时间：2026年9月2日24:00前",
+        "undergradYears": "在校本科生、研究生。专业不限，组队报名。",
+        "participationSchedule": "校赛比赛时间：2026年9月4日",
+        "eligibilityNotes": "允许跨专业组建团队"
+      }
+    }
+  ]
+}
